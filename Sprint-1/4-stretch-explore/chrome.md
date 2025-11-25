@@ -16,3 +16,37 @@ Now try invoking the function `prompt` with a string input of `"What is your nam
 
 What effect does calling the `prompt` function have?
 What is the return value of `prompt`?
+
+# JavaScript Dialog Functions: `alert` and `prompt`
+
+## 1. Using `alert`
+
+```javascript
+// Opens a modal dialog displaying the message "Hello world!"
+alert("Hello world!");
+```
+
+**Effect:**
+
+- Displays a popup message with an **OK button**.
+- Pauses JavaScript execution until the user clicks OK.
+
+---
+
+## 2. Using `prompt`
+
+```javascript
+// Opens a modal input dialog asking for the user's name
+let myName = prompt("What is your name?");
+```
+
+**Effect:**
+
+- Displays a popup input dialog with a text field and OK/Cancel buttons.
+- Pauses JavaScript execution until the user enters something or clicks Cancel.
+
+**Return value:**
+
+- If the user types something and clicks OK → returns the string entered.
+- If the user clicks Cancel → returns `null`.
+- The value is stored in the variable `myName`.
