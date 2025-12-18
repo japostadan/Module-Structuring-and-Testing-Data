@@ -15,5 +15,13 @@
 // It should return their Body Mass Index to 1 decimal place
 
 function calculateBMI(weight, height) {
-    // return the BMI of someone based off their weight and height
+  const validWeight = Number(weight);
+  const validHeight = Number(height);
+
+  const bmi = validWeight / (validHeight * validHeight);
+  return bmi.toFixed(1);
+
+  // return the BMI of someone based off their weight and height
 }
+console.log(calculateBMI(70, 1.73));
+

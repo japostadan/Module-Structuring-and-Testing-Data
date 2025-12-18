@@ -1,5 +1,4 @@
 // A set of words can be grouped together in different cases.
-
 // For example, "hello there" in snake case would be written "hello_there"
 // UPPER_SNAKE_CASE means taking a string and writing it in all caps with underscores instead of spaces.
 
@@ -14,3 +13,11 @@
 // You will need to come up with an appropriate name for the function
 // Use the MDN string documentation to help you find a solution
 // This might help https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toUpperCase
+function toUpperSnakeCase(str) {
+  if (typeof str !== "string") return "Invalid input";
+  let toConvert = str;
+  return toConvert.trim().split(/\s+/).join("_").toUpperCase();
+}
+console.log(toUpperSnakeCase("hello world"));
+console.log(toUpperSnakeCase("   Lord of    the rings   "));
+console.log(toUpperSnakeCase(312321));
