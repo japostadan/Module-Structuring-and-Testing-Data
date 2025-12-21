@@ -19,9 +19,7 @@ function calculateBMI(weight, height) {
   const validHeight = Number(height);
 
   const bmi = validWeight / (validHeight * validHeight);
-  return bmi.toFixed(1);
 
-  // return the BMI of someone based off their weight and height
+  return bmi.toFixed(1);
 }
 console.log(calculateBMI(70, 1.73));
-
