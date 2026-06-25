@@ -18,17 +18,22 @@ function formatTimeDisplay(seconds) {
 
 // a) When formatTimeDisplay is called how many times will pad be called?
 // =============> write your answer here
-
+// Three times
 // Call formatTimeDisplay with an input of 61, now answer the following:
 
 // b) What is the value assigned to num when pad is called for the first time?
 // =============> write your answer here
+// 0
 
 // c) What is the return value of pad is called for the first time?
 // =============> write your answer here
-
+// "00"
 // d) What is the value assigned to num when pad is called for the last time in this program?  Explain your answer
 // =============> write your answer here
-
+// 1, Because the value that will be stored in the remainingSeconds is 61 % 60
+// which is 1
 // e) What is the return value assigned to num when pad is called for the last time in this program?  Explain your answer
 // =============> write your answer here
+// "01", This is because  the padStart methond checks if the value from the
+// num.toString is less than 2 then it will add a padding in this case it is the
+// character '0'
